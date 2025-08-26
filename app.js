@@ -89,3 +89,93 @@ fruit.push ("kiwi");
   console.log(no);
   
   
+  var marks =[];
+marks.push(+prompt("Enter marks for subject 1 ") );
+marks.push(+prompt("Enter marks for subject 2 ") );
+marks.push(+prompt("Enter marks for subject 3 ") );
+
+var total= marks[0]+ marks[1] +marks [2];
+var avg =total / 3;
+console.log("total" +total);
+console.log( "average" + avg);
+
+
+var month = prompt("enter month number ");
+if (month === 12 || month <=2) {
+    console.log("winter");
+    
+    
+}else if (month >3 && month <= 5){
+    console.log("spring");
+    
+}
+else if(  month >=6 && month <=8 ){
+    console.log("summer");
+    
+}
+else {
+    console.log( "autumn");
+    
+};
+
+
+
+
+for (var i= 2 ; i <= 20 ; i+=2 ){
+   console.log(i);
+   
+
+};
+ 
+
+var names=["ali", "Sara", "Ahmed", "Ayesha"];
+for (var i=0 ; i < 4 ; i++){
+   console.log(names[i,2]);
+   
+};
+
+
+var num=prompt("enter a number");
+for(var i=1; i <=10 ; i++){
+   console.log(num  ,i ,"=", num* i);
+   
+};
+
+
+
+
+var number= [2, 4, 6, 8, 10];
+for(var i=0 ;i <=0 ;i++ ){
+   console.log( number+[i,]);
+   
+}
+
+
+var names =prompt("enter ur name");
+if(names === "alice" || names ==="bob"){
+   console.log("Wellcome!!")
+}else{
+   console.log("You are not authorized");
+   
+}
+
+var number = 7;
+
+if (number > 0) {
+    
+    if (number % 2 === 0) {
+        console.log("Positive Even");
+    } else {
+        console.log("Positive Odd");
+    }
+} else {
+    console.log("Negative number");
+}
+ 
+
+
+var fruit=['Apple', 'Banana', 'Cherry', 'Date', 'Elderberry'];
+fruit.splice(2,0,"mango");{
+   console.log(fruit);
+   
+}
